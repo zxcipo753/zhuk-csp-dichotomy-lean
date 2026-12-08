@@ -1,0 +1,26 @@
+{
+  "title": "Bulatov-Zhuk Finite-Domain CSP Dichotomy Theorem in Lean 4",
+  "version": "1.0.0",
+  "publication_date": "2026-12-09",
+  "upload_type": "software",
+  "description": "Lean 4.35.0 formalization of the Bulatov-Zhuk finite-domain Constraint Satisfaction Problem (CSP) dichotomy theorem. For every finite template T over a finite signature and every symbol numbering, ZhukCSP.csp_dichotomy establishes a linear word-operation stored NP verifier and proves that either T admits a weak near-unanimity (WNU) polymorphism and a fixed deterministic bounded-word Prim-counted stored-row program decides solvability in at most C * (n + m + 1)^E operations (under the explicit-variable input convention), or T admits no WNU polymorphism and stored signed 3-SAT reduces to CSP(T) via a linear-size, linear word-operation many-one reduction. The proof follows the universal-algebraic classification and Zhuk's 2024 domain-mass induction (Theorems 41-44) together with Bulatov-Jeavons-Krokhin algebraic hardness, and includes four machine-checked counterexamples and repairs to auxiliary statements in Zhuk (2020, 2024) plus a formal lower bound separating functional and stored-row scopes.",
+  "creators": [
+    {
+      "name": "Peng, Qian",
+      "orcid": "0009-0009-2486-2485"
+    },
+    {
+      "name": "Wu, Peiwei",
+      "orcid": "0009-0008-3096-1669"
+    }
+  ],
+  "license": "Apache-2.0",
+  "keywords": [
+    "Lean 4",
+    "constraint satisfaction problem",
+    "CSP dichotomy theorem",
+    "weak near-unanimity",
+    "universal algebra",
+    "computational complexity"
+  ]
+}

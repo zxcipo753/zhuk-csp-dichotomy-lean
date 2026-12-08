@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+title: "Bulatov-Zhuk Finite-Domain CSP Dichotomy Theorem in Lean 4"
+message: "If you use this formalization, please cite it using the metadata below."
+type: software
+version: "1.0.0"
+date-released: "2026-12-09"
+authors:
+  - family-names: "Peng"
+    given-names: "Qian"
+    email: "qianpeng@student.unimelb.edu.au"
+    orcid: "https://orcid.org/0009-0009-2486-2485"
+  - family-names: "Wu"
+    given-names: "Peiwei"
+    orcid: "https://orcid.org/0009-0008-3096-1669"
+repository-code: "https://github.com/zxcipo753/zhuk-csp-dichotomy-lean"
+keywords:
+  - Lean 4
+  - constraint satisfaction problem
+  - CSP dichotomy theorem
+  - weak near-unanimity polymorphism
+  - universal algebra
+  - computational complexity
+license: "Apache-2.0"
